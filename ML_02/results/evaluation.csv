@@ -1,0 +1,2 @@
+n_samples,n_clusters,silhouette_score,davies_bouldin_index,calinski_harabasz_index,adjusted_rand_index_vs_label
+10000,4,0.2858457255787542,1.1806136224589885,5190.09403051771,-0.012220052884448572
