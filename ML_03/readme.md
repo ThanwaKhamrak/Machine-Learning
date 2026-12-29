@@ -68,14 +68,15 @@ flowchart TD
 ## 5. สรุปผลการทดลองและผลลัพธ์ที่คาดว่าจะได้รับ
 
 ### ตัวอย่างสัญญาณคลื่นไฟฟ้าหัวใจในแต่ละคลาส
-![ECG Samples](ecg_samples.png)
+<img src="ecg_samples.png" alt="ECG Samples" width="700">
 
 ### การกระจายตัวของข้อมูลชุดฝึกสอน (Train Class Distribution)
-![Train Class Distribution](train_class_dist.png)
+<img src="train_class_dist.png" alt="Train Class Distribution" width="700">
+
 * **วิเคราะห์ข้อมูล:** ชุดข้อมูลมีลักษณะไม่สมดุล (Imbalanced Data) โดยคลาส `0` (การเต้นปกติ) มีสัดส่วนจำนวนข้อมูลมากที่สุดเมื่อเทียบกับกลุ่มอาการผิดปกติอื่นๆ
 
 ### ตารางความสับสน (Confusion Matrix)
-![Confusion Matrix](confusion_matrix.png)
+<img src="confusion_matrix.png" alt="Confusion Matrix" width="700">
 
 ### สรุปผลลัพธ์
 * **ประสิทธิภาพของโมเดล:** โมเดล Decision Tree สามารถเรียนรู้รูปแบบคลื่นสัญญาณและจำแนกกลุ่มอาการหลักที่มีจำนวนข้อมูลเพียงพอและมีลักษณะคลื่นชัดเจน (เช่น คลาส 0 และ คลาส 4) ได้อย่างแม่นยำ
